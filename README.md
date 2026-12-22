@@ -32,14 +32,14 @@ The study combines two independent REST API data sources and applies exploratory
 
 ## Repository Contents
 
-* `SENG425_NurmirayKalkan_23050921003_ProjectCode.ipynb` – End-to-end executable notebook (data collection, EDA, modeling, and export).
+* `SENG425_NurmirayKalkan_ProjectCode.ipynb` – End-to-end executable notebook (data collection, EDA, modeling, and export).
 * `docs/` – PDF versions of the final report, research poster, and presentation slides.
 * `tables/` – Summary CSV/JSON outputs (model metrics, seasonal errors, pairwise bootstrap comparisons).
 * `DATA_SOURCES.txt`, `environment.json`, `RESEARCH_METADATA.json` – Provenance and reproducibility metadata.
 
 ## How to Run
 
-1. Open `SENG425_NurmirayKalkan_23050921003_ProjectCode.ipynb` in Google Colab or Jupyter.
+1. Open `SENG425_NurmirayKalkan_ProjectCode.ipynb` in Google Colab or Jupyter.
 2. Run all cells sequentially to fetch the API data, train all seven model configurations, and regenerate the evaluation tables and figures.
 
 ## Limitations
