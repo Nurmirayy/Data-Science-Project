@@ -1,0 +1,12 @@
+{
+  "comparison": "2025 minus 2026 paired daily PM2.5 Jan1-Dec20",
+  "status": "ok",
+  "paired_days": 354,
+  "difference": 4.523057909604519,
+  "CI95": [
+    2.1045768596986814,
+    6.636081979755174
+  ],
+  "bootstrap_blocks_days": 7,
+  "draws": 1200
+}

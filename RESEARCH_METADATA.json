@@ -1,0 +1,11 @@
+{
+  "requested_start": "2024-01-01",
+  "requested_end": "2026-12-20",
+  "offline_structural_test_only": false,
+  "PM25_min": "2024-01-01 00:00:00",
+  "PM25_max": "2026-12-20 23:00:00",
+  "pm25_rows": 26040,
+  "selected_model_by_CV": "RandomForest",
+  "summary": "Models refer to contemporaneous PM2.5 estimation, not forward forecasting.",
+  "coverage_warning": "Always consult annual_data_coverage.csv."
+}

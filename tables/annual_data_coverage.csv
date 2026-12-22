@@ -1,0 +1,4 @@
+year,hours,pm25_valid,weather_valid,pm25_fraction,weather_fraction
+2024,8784,8784,8784,1.0,1.0
+2025,8760,8760,8760,1.0,1.0
+2026,8496,8496,8496,1.0,1.0

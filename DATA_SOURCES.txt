@@ -1,0 +1,4 @@
+Open-Meteo Weather: https://open-meteo.com/en/docs/historical-weather-api
+Open-Meteo Air Quality: https://open-meteo.com/en/docs/air-quality-api
+CAMS ENSEMBLE atmospheric composition: https://ads.atmosphere.copernicus.eu/
+Data retrieved by API; air pollutant values are modeled not station observations.
